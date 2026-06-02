@@ -1,0 +1,6 @@
+{
+  "name": "FMCG Sales Analyst AI",
+  "description": "AI-powered sales analytics dashboard for FMCG businesses (MT & Ecommerce).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

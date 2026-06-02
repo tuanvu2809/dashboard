@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@media print {
+  /* Hide elements that shouldn't be printed */
+  aside, header, button, .print-hidden {
+    display: none !important;
+  }
+
+  /* Allow auto-height and visible overflow to enable multi-page scrolling and printing */
+  html, body, #root {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .h-screen { 
+    height: auto !important; 
+    display: block !important; 
+  }
+  
+  .flex-1 {
+    display: block !important;
+    flex: none !important;
+  }
+
+  .overflow-hidden, .overflow-auto, .overflow-y-auto { 
+    overflow: visible !important; 
+  }
+  
+  .min-h-0 { 
+    min-height: auto !important; 
+  }
+  
+  /* Ensure colors and backgrounds print correctly */
+  * { 
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  
+  /* Keep elements from getting split across pages where possible */
+  .bg-white, .bg-slate-900, .recharts-wrapper {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* Better spacing for print */
+  main {
+    padding: 0 !important;
+  }
+}
